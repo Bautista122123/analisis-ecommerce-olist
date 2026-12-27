@@ -126,6 +126,9 @@ docs/oracle.md             Qué cambiaría en Oracle Database
 
 Requisitos: PostgreSQL 14+ y los CSV de Kaggle (ver [data/README.md](data/README.md)).
 
+Windows: doble clic en `scripts/run_all.bat` (pide la contraseña de `postgres`).
+
+Linux o Mac:
 ```bash
 createdb olist
 bash scripts/run_all.sh olist
