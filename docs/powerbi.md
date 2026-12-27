@@ -1,4 +1,6 @@
-# Dashboard en Power BI: paso a paso
+# Dashboard en Power BI: plan (próximo paso)
+
+> Todavía no está hecho. Este documento es el plan para armarlo.
 
 Tiempo estimado: 2 a 3 horas. Necesitás Power BI Desktop (gratis, Windows)
 y la base `olist` ya cargada con `scripts/run_all.sh`.

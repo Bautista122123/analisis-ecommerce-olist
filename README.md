@@ -1,12 +1,12 @@
-# Análisis de un e-commerce con SQL y Power BI
+# Análisis de un e-commerce con SQL
 
 Proyecto de análisis de datos sobre **Olist**, un marketplace de Brasil que
 publicó ~100.000 pedidos reales (2016-2018). Lo planteo como si fuera el
 área de datos de la empresa: llegan preguntas de negocio y las respondo con
-SQL sobre una base PostgreSQL diseñada desde cero, con un dashboard en
-Power BI (en preparación) y recomendaciones concretas.
+SQL sobre una base PostgreSQL diseñada desde cero y cierro con
+recomendaciones concretas. El dashboard en Power BI es el próximo paso.
 
-**Herramientas:** PostgreSQL · SQL (CTEs, funciones de ventana, vistas, índices) · Power BI · Git
+**Herramientas:** PostgreSQL · SQL (CTEs, funciones de ventana, vistas, índices) · Git
 
 ## Preguntas de negocio
 
@@ -107,7 +107,7 @@ Decisiones de diseño:
 - `products` no tiene FK a `category_translation`: hay categorías sin traducción
   (se detectan en los controles de calidad).
 - La lógica de negocio vive en **vistas** (`vw_orders`, `vw_order_items`,
-  `vw_customer_rfm`), que usan tanto las consultas como Power BI.
+  `vw_customer_rfm`), que usan las consultas y que va a usar el dashboard de Power BI.
 
 ## Estructura
 
@@ -118,7 +118,7 @@ sql/02_quality_checks.sql  Controles de calidad de datos
 sql/03_views.sql           Vistas de negocio
 sql/04_indexes.sql         Índices y prueba de rendimiento
 analysis/                  Una consulta por pregunta de negocio
-docs/powerbi.md            Cómo se armó el dashboard
+docs/powerbi.md            Plan del dashboard de Power BI (próximo paso)
 docs/oracle.md             Qué cambiaría en Oracle Database
 ```
 
@@ -147,6 +147,7 @@ Los índices aceleran las búsquedas puntuales. En una consulta que lee buena pa
 tabla, PostgreSQL la recorre entera igual, así que el índice casi no cambia nada.
 
 ## Próximos pasos
+- Dashboard en Power BI conectado a las vistas (plan en [docs/powerbi.md](docs/powerbi.md)).
 - Automatizar la carga diaria con Python y GitHub Actions.
 - Llevar el mismo análisis a Databricks con Spark SQL.
 
