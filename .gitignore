@@ -1,0 +1,4 @@
+# Los datos originales no se suben (pesan ~120 MB y tienen licencia propia)
+data/*.csv
+*.pbix.bak
+.DS_Store

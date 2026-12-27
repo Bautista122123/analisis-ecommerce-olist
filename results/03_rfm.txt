@@ -1,0 +1,16 @@
+       segmento       | clientes | clientes_pct | facturacion | facturacion_pct | gasto_promedio | recencia_prom_dias 
+----------------------+----------+--------------+-------------+-----------------+----------------+--------------------
+ Nuevos de alto valor |    14612 |         15.4 |     4427438 |            28.1 |         303.00 |                 97
+ Alto valor perdido   |    13955 |         14.7 |     4315640 |            27.4 |         309.25 |                401
+ En observación       |    18372 |         19.3 |     2810161 |            17.9 |         152.96 |                226
+ Perdidos             |    23010 |         24.2 |     1674178 |            10.6 |          72.76 |                402
+ Nuevos               |    22147 |         23.3 |     1617895 |            10.3 |          73.05 |                 96
+ Leales en riesgo     |     1652 |          1.7 |      492874 |             3.1 |         298.35 |                327
+ Campeones            |     1235 |          1.3 |      397341 |             2.5 |         321.73 |                 94
+(7 rows)
+
+ facturacion_top20_clientes_pct 
+--------------------------------
+                           53.6
+(1 row)
+
