@@ -16,7 +16,7 @@ y la base `olist` ya cargada con `scripts/run_all.sh`.
 
 **Opción B, conectado a la base:** Inicio → Obtener datos → Base de datos
 PostgreSQL. Servidor `localhost`, base `olist`, modo **Importar**, y elegí
-`vw_orders`, `vw_order_items` y `clientes_rfm` del esquema `olist`.
+`vw_orders`, `vw_order_items` y `vw_customer_rfm` del esquema `olist`.
 
 **Relaciones** (Vista de modelo, arrastrar una columna sobre la otra):
 - `items[order_id]` → `pedidos[order_id]` (muchos a uno).
